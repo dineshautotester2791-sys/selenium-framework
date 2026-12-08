@@ -23,6 +23,10 @@ public final class DriverFactory {
                     if (headless) {
                         options.addArguments("--headless=new");
                     }
+                    if (Boolean.parseBoolean(System.getProperty("headless", "false"))) {
+                        options.addArguments("--headless=new");
+                        options.addArguments("--window-size=1920,1080");
+                    }
                     yield new ChromeDriver(options);
                 }
                 case FIREFOX -> new FirefoxDriver();
