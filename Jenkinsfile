@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/<your-username>/selenium-framework.git'
+                git branch: 'main', url: 'https://github.com/dineshautotester2791-sys/selenium-framework.git'
             }
         }
         stage('Run Selenium Tests') {
